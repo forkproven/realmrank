@@ -25,14 +25,17 @@ cost the endorsers something real. That is what this realm does.
 - Realm: `gno.land/r/g1dmmk0252asyuzhzwyse6yw7zt5m5p7uzejy5t6/realmrank`
 - Board (no wallet needed):
   https://onyx.testnets.gno.land/r/g1dmmk0252asyuzhzwyse6yw7zt5m5p7uzejy5t6/realmrank
-- Deploy tx: *(added at deploy time — see CHECKLIST-SUBMIT.md)*
-- Seed txs (register/endorse loop executed live): *(added at deploy time)*
+- Deploy tx: `tC2FqDGPQlCnufpcU1E6WVMURoFtutc7gGVlrz43apM=` (Onyx
+  height 1685625, 7 Dec 2026) — Render verified live on-chain.
+- Seed txs (register/endorse loop executed live): *pending — the two
+  endorser keys have not been faucet-funded yet, so the seed has not
+  run; the board fills once they are.*
 
-> Status at first publication (7 Dec 2026): code and tests complete
-> (below). The Onyx faucet's drip endpoint is captcha-gated, so the
-> deploy transaction waits on a single browser faucet claim; the deploy
-> + seed scripts in `scripts/` are ready and the live link above is the
-> exact address the realm will occupy.
+> Status (7 Dec 2026): **DEPLOYED AND LIVE on Onyx.** The realm
+> answers Render queries on-chain at the address above (board shows
+> 0 registered realms until the seed runs). Code and tests complete
+> (below); deploy executed via `scripts/deploy.sh` after the faucet
+> claim landed (deployer funded 100 GNOT, confirmed on-chain).
 
 ## Tests
 
