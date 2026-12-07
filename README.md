@@ -27,15 +27,36 @@ cost the endorsers something real. That is what this realm does.
   https://onyx.testnets.gno.land/r/g1dmmk0252asyuzhzwyse6yw7zt5m5p7uzejy5t6/realmrank
 - Deploy tx: `tC2FqDGPQlCnufpcU1E6WVMURoFtutc7gGVlrz43apM=` (Onyx
   height 1685625, 7 Dec 2026) — Render verified live on-chain.
-- Seed txs (register/endorse loop executed live): *pending — the two
-  endorser keys have not been faucet-funded yet, so the seed has not
-  run; the board fills once they are.*
+- Seed txs (register/endorse loop executed live): **done 7 Dec 2026 —
+  8 registrations + 7 endorsements, 15/15 confirmed on-chain.** The
+  board now reads: #1 TavernTab 800000 (2 endorsers), #2 YuleCircle
+  450000, #3 BagiDuit 400000, #4 RealmRank 250000, #5 Quester 200000,
+  #6 TavernBets 150000, plus OracleBoard and ShiftCover registered at
+  0 stake. Register txs: `g5LQTvVs6XXoBrIO+28Pu/t+iqy/PGcJ6iKlMIffTUE=`,
+  `CXyKoG+yoaV1afb3A4/beu1rTEDJTnRvxMX94i+rLe4=`,
+  `m02fickUkVH4l9dLFYbFi95ruLC8dSMOIMlRNwgjhu4=`,
+  `90H2YRIBf0vItiGAebUOtO3k9ErtvSB6n0+WSrJTWDA=`,
+  `QVZroZQIA0wOHtiP0m5z+hIW9opsRWt8u7ExOGlRFQw=`,
+  `m5f7+5fEFb1c/VK2gLPFg4wfijhKB2jTdysh0uKyVww=`,
+  `e6cpXqZSaliu6lnkNb7DrRtuTF7nKwQjqzk/nUPegys=`,
+  `rcsW0NjS62072BhR0WKom+NnATYT6DPwt/dCBnfzNC4=`. Endorse txs:
+  `h3NlUaCOQ4wtoBP8OPVXUb8q8t8xNhw380raen0gTRQ=`,
+  `Sb8PeYEXkgap1t3HKL/8sumB8dFpS66zw2andBZvZ7Y=`,
+  `E2mxlJI3BO9ytuGYb254z6HwSMc9n169p+/1QfA+JGg=`,
+  `nTignujIeXC/ICkVKcwK5uOuUytMpjIROTLGKgL5784=`,
+  `C5/i8pHeRvLryWd6HEjt5sMhEG/HCrUU0puLQ+7QHo8=`,
+  `iQb4nSfweRjW0WGiTmKkKQ5qGMkQXqPSQlq15v471hw=`,
+  `OCD1MGnuLAIi1cS8y9G46MQWyKxO78p9j8IIduWSB28=`.
 
-> Status (7 Dec 2026): **DEPLOYED AND LIVE on Onyx.** The realm
-> answers Render queries on-chain at the address above (board shows
-> 0 registered realms until the seed runs). Code and tests complete
+> Status (7 Dec 2026): **DEPLOYED, LIVE AND SEEDED on Onyx.** The
+> realm answers Render queries on-chain at the address above; the
+> board shows 8 registered realms with a live, stake-ordered ranking
+> (verified via `vm/qrender` after the seed). Code and tests complete
 > (below); deploy executed via `scripts/deploy.sh` after the faucet
-> claim landed (deployer funded 100 GNOT, confirmed on-chain).
+> claim landed (deployer funded 100 GNOT, confirmed on-chain); seed
+> executed from the three project keys (endorser-b topped up by an
+> internal transfer from the deployer after the faucet's per-IP claim
+> limit refused its second claim).
 
 ## Tests
 
